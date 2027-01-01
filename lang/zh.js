@@ -67,9 +67,6 @@ LANG.zh={
 "Find my lessons": "查找我的课程",
 "[1:Still under construction.] You can look around, but booking isn’t open yet.": "[1:仍在建设中。]你可以先看看，但预约尚未开放。",
 "My portrait in flickering white dots: a clear face, a body fading into dust. The dots turn into a hydrogen orbital, a black hole, a crowd gathering in a valley and Feynman diagrams, and back into me each time": "由闪烁的白点构成的我的肖像：清晰的脸，身体渐渐化为尘埃。这些点依次变成氢原子轨道、黑洞、聚拢在山谷中的一群点和费曼图，每次又变回我",
-"Born in San Marino, Italian-American. My favorite city is Rimini, and most of my good memories are around its harbor.": "出生于圣马力诺，意大利裔美国人。我最喜欢的城市是里米尼，我大部分美好的回忆都在它的港口一带。",
-"I studied physics, then moved to mathematics. I’m finishing a master’s at the University of Bologna: stochastic equations, inverse problems, numerical methods. Next I want to work on the mathematics behind AI.": "我先学物理，后来转向数学。我即将在博洛尼亚大学完成硕士学业：随机方程、反问题、数值方法。之后我想研究人工智能背后的数学。",
-"I’m a nerd, drawn to epistemology, analytic philosophy, the philosophy of science, the social sciences, history and politics. I also love photographing things, places and people, whether I’m traveling the world or out on my motorbike.": "我是个书呆子，着迷于认识论、分析哲学、科学哲学、社会科学、历史和政治。我也喜欢拍摄事物、地方和人，无论是环游世界还是骑着摩托车。",
 "Sports": "运动",
 "Gym rat with a passion for American sports": "健身房常客，热爱美式运动",
 "Cooking": "烹饪",
@@ -289,5 +286,11 @@ LANG.zh={
 "Ring": "圆环",
 "Circular sector": "扇形",
 "Square plate": "方板",
-"Lessons in Italian or English, as you prefer.": "课程可用意大利语或英语进行，由你选择。"
+"Lessons in Italian or English, as you prefer.": "课程可用意大利语或英语进行，由你选择。",
+"Hi, my name is Alessandro. I’m Italian and American, born in the Republic of San Marino and raised in Rimini. Its harbor is on the home page because it’s my favorite place on the face of the earth.": "你好，我叫 Alessandro。我是意大利人，也是美国人，出生在圣马力诺共和国，在里米尼长大。首页上是里米尼的港口，因为那是世界上我最喜欢的地方。",
+"I fell in love with science when I was a kid. My first physics book was The Feynman Lectures on Physics. To be honest, I didn’t really understand any of it, but I kept trying my best. After high school, I dreamt of studying the strange geometry of spacetime. What really caught my attention was the idea that a body in free fall follows a geodesic, and that in its own frame, locally, gravity disappears. At first, this way of explaining inertia really bothered me. So I decided to work through some examples of the field equations, just to get my hands dirty.": "我从小就爱上了科学。我的第一本物理书是《费曼物理学讲义》。说实话，我当时几乎什么都没看懂，但一直在尽力尝试。高中毕业后，我梦想研究时空的奇特几何。真正吸引我的是这样一个想法：自由下落的物体沿测地线运动，而在它自身的参考系中，引力在局部消失了。起初，这种解释惯性的方式让我很不舒服。于是我决定动手算几个场方程的例子，亲自体会一下。",
+"After that, I felt my interest in pure physics fading, and I became more curious about applications. I thought about studying complex systems and their dynamics, and that’s exactly what drew me to the mathematical structures behind everything. So I changed path and studied mathematics from the ground up. Starting from scratch wasn’t easy, because mathematicians think in a totally different way, but my curiosity never left me and helped me through the entire journey.": "在那之后，我感到自己对纯物理的兴趣在减退，对应用越来越好奇。我想过研究复杂系统及其动力学，而正是这一点把我引向了万物背后的数学结构。于是我换了方向，从基础开始学习数学。从零开始并不容易，因为数学家的思维方式完全不同，但好奇心从未离开我，并陪我走完了全程。",
+"Now I’m more interested in the applications of mathematics. I see math as an instrument to experiment, simulate data and find patterns that could be useful in many fields, from finance to economics, from physics to biology. It fascinates me how one idea transfers from one field to another.": "现在我对数学的应用更感兴趣。我把数学看作一种工具，用来做实验、模拟数据、寻找在许多领域都可能有用的规律，从金融到经济，从物理到生物。一个想法能从一个领域转移到另一个领域，这让我着迷。",
+"I’m also very interested in philosophy, mainly the analytic tradition and the philosophy of language, and in history and politics. That’s what I usually read in my free time, with a novel here and there.": "我对哲学也很感兴趣，主要是分析传统和语言哲学，还有历史和政治。这些是我闲暇时常读的内容，偶尔也读一本小说。",
+"As for the rest, I’m a nerd who’s into training and American sports. Like everyone on the planet, I like food and traveling, and I take photos every time I get my hands on one of my cameras.": "至于其他方面，我是个喜欢健身和美式运动的书呆子。和地球上所有人一样，我喜欢美食和旅行，每次拿起自己的相机，我都会拍照。"
 }

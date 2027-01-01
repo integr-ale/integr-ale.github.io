@@ -67,9 +67,6 @@ LANG.ja={
 "Find my lessons": "自分のレッスンを探す",
 "[1:Still under construction.] You can look around, but booking isn’t open yet.": "[1:まだ制作中です。]見て回ることはできますが、予約はまだ受け付けていません。",
 "My portrait in flickering white dots: a clear face, a body fading into dust. The dots turn into a hydrogen orbital, a black hole, a crowd gathering in a valley and Feynman diagrams, and back into me each time": "またたく白い点で描いた私の肖像：くっきりした顔と、塵へと消えていく体。点は水素の軌道、ブラックホール、谷に集まる群れ、ファインマン図へと変わり、そのたびに私に戻る",
-"Born in San Marino, Italian-American. My favorite city is Rimini, and most of my good memories are around its harbor.": "サンマリノ生まれのイタリア系アメリカ人。好きな街はリミニで、良い思い出のほとんどはその港のまわりにあります。",
-"I studied physics, then moved to mathematics. I’m finishing a master’s at the University of Bologna: stochastic equations, inverse problems, numerical methods. Next I want to work on the mathematics behind AI.": "物理を学び、それから数学に移りました。ボローニャ大学の修士課程を終えるところです：確率方程式、逆問題、数値解法。次は、AIを支える数学に取り組みたいと思っています。",
-"I’m a nerd, drawn to epistemology, analytic philosophy, the philosophy of science, the social sciences, history and politics. I also love photographing things, places and people, whether I’m traveling the world or out on my motorbike.": "認識論、分析哲学、科学哲学、社会科学、歴史、政治に惹かれるオタクです。世界を旅するときもバイクで走るときも、物や場所や人を撮るのが大好きです。",
 "Sports": "スポーツ",
 "Gym rat with a passion for American sports": "ジム通いが日課、アメリカンスポーツに夢中",
 "Cooking": "料理",
@@ -289,5 +286,11 @@ LANG.ja={
 "Ring": "円環",
 "Circular sector": "扇形",
 "Square plate": "正方形の板",
-"Lessons in Italian or English, as you prefer.": "レッスンはイタリア語でも英語でも、お好きなほうで。"
+"Lessons in Italian or English, as you prefer.": "レッスンはイタリア語でも英語でも、お好きなほうで。",
+"Hi, my name is Alessandro. I’m Italian and American, born in the Republic of San Marino and raised in Rimini. Its harbor is on the home page because it’s my favorite place on the face of the earth.": "こんにちは、Alessandro です。イタリア人であり、アメリカ人でもあります。サンマリノ共和国で生まれ、リミニで育ちました。ホームページにリミニの港があるのは、この世で一番好きな場所だからです。",
+"I fell in love with science when I was a kid. My first physics book was The Feynman Lectures on Physics. To be honest, I didn’t really understand any of it, but I kept trying my best. After high school, I dreamt of studying the strange geometry of spacetime. What really caught my attention was the idea that a body in free fall follows a geodesic, and that in its own frame, locally, gravity disappears. At first, this way of explaining inertia really bothered me. So I decided to work through some examples of the field equations, just to get my hands dirty.": "子どものころ、科学に恋をしました。最初の物理の本は『ファインマン物理学』です。正直に言うと、ほとんど何も理解できませんでしたが、できる限り挑み続けました。高校を出てからは、時空の不思議な幾何学を学ぶことを夢見ていました。心をつかまれたのは、自由落下する物体は測地線に沿って進み、その物体自身の座標系では、局所的に重力が消えるという考えです。最初は、慣性をこのように説明することがどうにも気になって仕方ありませんでした。そこで、とにかく手を動かそうと、場の方程式の例をいくつか解いてみることにしました。",
+"After that, I felt my interest in pure physics fading, and I became more curious about applications. I thought about studying complex systems and their dynamics, and that’s exactly what drew me to the mathematical structures behind everything. So I changed path and studied mathematics from the ground up. Starting from scratch wasn’t easy, because mathematicians think in a totally different way, but my curiosity never left me and helped me through the entire journey.": "その後、純粋な物理への関心が薄れていくのを感じ、応用のほうに興味がわいてきました。複雑系とそのダイナミクスを学ぼうと考え、まさにそれが、あらゆるものの背後にある数学的構造へと私を引き寄せました。そこで進路を変え、数学を基礎から学びました。数学者の考え方はまったく違うので、ゼロからの出発は簡単ではありませんでしたが、好奇心は決して消えず、この道のりをずっと支えてくれました。",
+"Now I’m more interested in the applications of mathematics. I see math as an instrument to experiment, simulate data and find patterns that could be useful in many fields, from finance to economics, from physics to biology. It fascinates me how one idea transfers from one field to another.": "今は数学の応用のほうに関心があります。私にとって数学は、実験し、データをシミュレートし、金融から経済、物理から生物学まで、多くの分野で役立ちうるパターンを見つけるための道具です。一つの考えがある分野から別の分野へ移っていくことに魅了されます。",
+"I’m also very interested in philosophy, mainly the analytic tradition and the philosophy of language, and in history and politics. That’s what I usually read in my free time, with a novel here and there.": "哲学、とくに分析哲学の伝統と言語哲学、そして歴史と政治にも強い関心があります。空いた時間にはたいていそうした本を読み、ときどき小説も読みます。",
+"As for the rest, I’m a nerd who’s into training and American sports. Like everyone on the planet, I like food and traveling, and I take photos every time I get my hands on one of my cameras.": "そのほかには、トレーニングとアメリカンスポーツが好きなオタクです。地球上のみんなと同じように、食べることと旅が好きで、自分のカメラを手にするたびに写真を撮ります。"
 }
