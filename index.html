@@ -116,6 +116,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border:0;border-radiu
   <article class="p"><div><h2>Shapes made of splines</h2>
     <p>In isogeometric analysis, the splines that draw a shape also carry the solution of the equation on it. So the first job is to get the shape exactly right, and NURBS can draw a true circle where polynomials can’t.</p>
     <p>These are the geometries from my numerical analysis project: a plate with a hole, a rounded plate, a circular sector.</p>
+    <p>The same idea then solves Maxwell’s equations in 3D, on a torus the size of a tokamak: the magnetic field between plasma and wall, and the resonant modes of the empty chamber. The plasma itself is not modelled: its surface is given.</p>
     <div class="l"><a href="https://github.com/integr-ale/iga-nurbs-geometry" target="_blank" rel="noopener">Source</a></div></div>
     <div class="pic"><canvas id="iga" role="img" aria-label="A colored solution of the Poisson equation on a shape that changes from a plate with a hole to a ring, a circular sector and a square"></canvas><p>Yellow: the control points that bend the shape. Colors: the solution of −Δu = f with u = 0 on the edge, for a wandering source, solved live as the shape changes.</p></div></article>
   <article class="p"><div><h2>Bachelor’s thesis in physics</h2>

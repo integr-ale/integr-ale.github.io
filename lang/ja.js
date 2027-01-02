@@ -29,6 +29,7 @@ LANG.ja={
 "Shapes made of splines": "スプラインでできた形",
 "In isogeometric analysis, the splines that draw a shape also carry the solution of the equation on it. So the first job is to get the shape exactly right, and NURBS can draw a true circle where polynomials can’t.": "アイソジオメトリック解析では、形を描くスプラインがその上の方程式の解も表します。だからまず形が正確でなければならず、NURBSなら本物の円を描けます。多項式にはできません。",
 "These are the geometries from my numerical analysis project: a plate with a hole, a rounded plate, a circular sector.": "数値解析のプロジェクトで使った形状です：穴あき板、角の丸い板、扇形。",
+"The same idea then solves Maxwell’s equations in 3D, on a torus the size of a tokamak: the magnetic field between plasma and wall, and the resonant modes of the empty chamber. The plasma itself is not modelled: its surface is given.": "同じ考え方で、次にトカマクほどの大きさのトーラス上でマクスウェル方程式を3次元で解きます：プラズマと壁の間の磁場と、空の容器の共鳴モードです。プラズマ自体はモデル化せず、その表面は与えられたものとします。",
 "Source": "ソースコード",
 "A colored solution of the Poisson equation on a shape that changes from a plate with a hole to a ring, a circular sector and a square": "穴あき板から円環、扇形、正方形へと変わる形の上の、ポアソン方程式の色付きの解",
 "Yellow: the control points that bend the shape. Colors: the solution of −Δu = f with u = 0 on the edge, for a wandering source, solved live as the shape changes.": "黄色：形を曲げる制御点。色：境界で u = 0 とした −Δu = f の解。動く湧き出しに対して、形の変化に合わせてその場で解いています。",

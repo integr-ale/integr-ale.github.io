@@ -29,6 +29,7 @@ LANG.zh={
 "Shapes made of splines": "由样条构成的形状",
 "In isogeometric analysis, the splines that draw a shape also carry the solution of the equation on it. So the first job is to get the shape exactly right, and NURBS can draw a true circle where polynomials can’t.": "在等几何分析中，绘制形状的样条同时也承载着方程在该形状上的解。所以形状首先必须精确，而NURBS能画出真正的圆，多项式做不到。",
 "These are the geometries from my numerical analysis project: a plate with a hole, a rounded plate, a circular sector.": "这些是我数值分析项目中的几何形状：带孔板、圆角板、扇形。",
+"The same idea then solves Maxwell’s equations in 3D, on a torus the size of a tokamak: the magnetic field between plasma and wall, and the resonant modes of the empty chamber. The plasma itself is not modelled: its surface is given.": "同样的思路随后用来求解三维麦克斯韦方程组，区域是托卡马克大小的环面：等离子体与壁之间的磁场，以及空腔室的共振模式。等离子体本身没有建模：它的表面是给定的。",
 "Source": "源代码",
 "A colored solution of the Poisson equation on a shape that changes from a plate with a hole to a ring, a circular sector and a square": "泊松方程的彩色解，所在的形状从带孔板变为圆环、扇形和正方形",
 "Yellow: the control points that bend the shape. Colors: the solution of −Δu = f with u = 0 on the edge, for a wandering source, solved live as the shape changes.": "黄色：使形状弯曲的控制点。颜色：−Δu = f 的解，边界上 u = 0，源在移动，随形状变化实时求解。",
